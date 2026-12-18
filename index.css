@@ -1,44 +1,39 @@
 /* ==========================================================================
-   《Melty Blood》系列中文专题站 - 全局样式表
-   设计主题：猩红月夜 / 苍蓝魔眼 / 哥特都市奇幻
+   《Melty Blood》系列中文专题站 - 全局样式表（视觉与立绘全面升级版）
+   设计主题：猩红月夜 / 苍蓝魔眼 / 武内崇美学哥特都市奇幻
    ========================================================================== */
 
 :root {
-  /* 核心色板 */
   --bg-deep: #090a10;
   --bg-surface: #11131f;
-  --bg-card: rgba(20, 22, 36, 0.78);
-  --bg-card-hover: rgba(28, 31, 50, 0.92);
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-accent: rgba(214, 48, 76, 0.45);
+  --bg-card: rgba(18, 20, 34, 0.84);
+  --bg-card-hover: rgba(26, 29, 48, 0.94);
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-accent: rgba(214, 48, 76, 0.5);
 
-  /* 主题强调色 */
   --crimson: #d6304c;
   --crimson-bright: #ff4766;
-  --crimson-glow: rgba(214, 48, 76, 0.35);
+  --crimson-glow: rgba(214, 48, 76, 0.38);
   --moon-blue: #4f86ff;
-  --moon-blue-glow: rgba(79, 134, 255, 0.3);
+  --moon-blue-glow: rgba(79, 134, 255, 0.32);
   --gold: #d6b26e;
 
-  /* 文本层级 */
-  --text-primary: #f2f4f8;
-  --text-secondary: #a8b0c4;
-  --text-muted: #6e768e;
+  --text-primary: #f4f6fa;
+  --text-secondary: #aeb6ca;
+  --text-muted: #767f99;
 
-  /* 排版与尺寸 */
   --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, serif;
   --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", Consolas, monospace;
 
-  --max-width: 1180px;
+  --max-width: 1240px;
   --nav-height: 70px;
   --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 18px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
   --transition: 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-/* 基础重置 */
 *,
 *::before,
 *::after {
@@ -61,7 +56,7 @@ body {
   overflow-x: hidden;
   background-image:
     radial-gradient(circle at 82% 12%, rgba(214, 48, 76, 0.14), transparent 42%),
-    radial-gradient(circle at 12% 78%, rgba(79, 134, 255, 0.1), transparent 46%),
+    radial-gradient(circle at 12% 78%, rgba(79, 134, 255, 0.11), transparent 46%),
     linear-gradient(180deg, #090a10 0%, #0d0f1a 50%, #08090f 100%);
   background-attachment: fixed;
 }
@@ -82,7 +77,6 @@ svg {
   max-width: 100%;
 }
 
-/* 通用容器 */
 .container {
   width: 100%;
   max-width: var(--max-width);
@@ -98,9 +92,9 @@ svg {
   top: 0;
   z-index: 100;
   height: var(--nav-height);
-  background: rgba(9, 10, 16, 0.84);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: rgba(9, 10, 16, 0.86);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -136,7 +130,7 @@ svg {
   position: absolute;
   inset: -4px;
   border-radius: 50%;
-  border: 1px solid rgba(214, 48, 76, 0.4);
+  border: 1px solid rgba(214, 48, 76, 0.45);
 }
 
 .brand-text {
@@ -175,12 +169,12 @@ svg {
 
 .nav-links a:hover {
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.06);
 }
 
 .nav-links a.active {
   color: var(--text-primary);
-  background: rgba(214, 48, 76, 0.16);
+  background: rgba(214, 48, 76, 0.18);
 }
 
 .nav-links a.active::after {
@@ -209,20 +203,29 @@ svg {
 }
 
 /* ==========================================================================
-   Hero 主视觉区域
+   首页 Hero 主视觉区域（融合 AI 绘制血月主视觉）
    ========================================================================== */
 .hero {
   position: relative;
-  padding: 88px 0 76px;
+  padding: 86px 0 74px;
   overflow: hidden;
   border-bottom: 1px solid var(--border-subtle);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-has-art {
+  background-image:
+    linear-gradient(90deg, rgba(8, 9, 16, 0.94) 0%, rgba(9, 10, 18, 0.78) 54%, rgba(9, 10, 18, 0.65) 100%),
+    linear-gradient(180deg, rgba(9, 10, 16, 0.35) 0%, rgba(9, 10, 16, 0.96) 100%),
+    url("assets/hero-bloodmoon.jpg");
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
+  grid-template-columns: 1.12fr 0.88fr;
   align-items: center;
-  gap: 48px;
+  gap: 44px;
 }
 
 .hero-eyebrow {
@@ -235,26 +238,26 @@ svg {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--crimson-bright);
-  background: rgba(214, 48, 76, 0.12);
-  border: 1px solid rgba(214, 48, 76, 0.3);
+  background: rgba(214, 48, 76, 0.16);
+  border: 1px solid rgba(214, 48, 76, 0.38);
   margin-bottom: 20px;
 }
 
 .hero h1 {
   font-family: var(--font-serif);
-  font-size: clamp(2.2rem, 4.6vw, 3.6rem);
+  font-size: clamp(2.2rem, 4.4vw, 3.5rem);
   line-height: 1.18;
   letter-spacing: 0.04em;
   margin-bottom: 18px;
-  background: linear-gradient(135deg, #ffffff 20%, #f5b8c2 65%, #9ec2ff 100%);
+  background: linear-gradient(135deg, #ffffff 22%, #f8c0ca 65%, #a2c6ff 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .hero-lead {
-  font-size: 1.06rem;
-  color: var(--text-secondary);
+  font-size: 1.04rem;
+  color: #cdd4e6;
   max-width: 600px;
   margin-bottom: 30px;
 }
@@ -263,6 +266,45 @@ svg {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
+}
+
+.hero-artwork-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-accent);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.65),
+    0 0 40px rgba(214, 48, 76, 0.22);
+}
+
+.hero-artwork-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.hero-artwork-card:hover img {
+  transform: scale(1.04);
+}
+
+.hero-artwork-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 18px 22px;
+  background: linear-gradient(180deg, transparent 0%, rgba(7, 8, 14, 0.92) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hero-artwork-overlay span {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  color: var(--gold);
 }
 
 /* 按钮 */
@@ -283,117 +325,53 @@ svg {
 .btn-primary {
   background: linear-gradient(135deg, var(--crimson), #9e1932);
   color: #fff;
-  box-shadow: 0 8px 24px rgba(214, 48, 76, 0.32);
+  box-shadow: 0 8px 24px rgba(214, 48, 76, 0.35);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(214, 48, 76, 0.48);
+  box-shadow: 0 12px 30px rgba(214, 48, 76, 0.52);
 }
 
 .btn-outline {
-  background: rgba(255, 255, 255, 0.04);
-  border-color: var(--border-subtle);
+  background: rgba(15, 17, 29, 0.65);
+  border-color: rgba(255, 255, 255, 0.18);
   color: var(--text-primary);
 }
 
 .btn-outline:hover {
   border-color: var(--moon-blue);
-  background: rgba(79, 134, 255, 0.1);
+  background: rgba(79, 134, 255, 0.14);
   transform: translateY(-2px);
 }
 
-/* 首页红月魔眼视觉徽章 */
-.hero-visual {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 300px;
-}
-
-.blood-moon-emblem {
-  position: relative;
-  width: 260px;
-  height: 260px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 38% 35%, #ff6b83 0%, #c9213f 48%, #540615 85%, #1d0208 100%);
-  box-shadow:
-    0 0 60px rgba(214, 48, 76, 0.42),
-    0 0 120px rgba(79, 134, 255, 0.16),
-    inset -18px -18px 36px rgba(0, 0, 0, 0.55);
-  animation: moonPulse 6s ease-in-out infinite;
-}
-
-.blood-moon-emblem::before {
-  content: "";
-  position: absolute;
-  inset: -20px;
-  border-radius: 50%;
-  border: 1px dashed rgba(214, 178, 110, 0.35);
-  animation: slowSpin 38s linear infinite;
-}
-
-.blood-moon-emblem::after {
-  content: "";
-  position: absolute;
-  inset: -38px;
-  border-radius: 50%;
-  border: 1px solid rgba(79, 134, 255, 0.25);
-  clip-path: polygon(0 0, 62% 0, 50% 50%, 100% 38%, 100% 100%, 35% 100%, 50% 50%, 0 65%);
-  animation: slowSpinReverse 26s linear infinite;
-}
-
-.emblem-lines {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-}
-
-.emblem-caption {
-  position: absolute;
-  bottom: -14px;
-  padding: 6px 16px;
-  background: rgba(11, 13, 22, 0.9);
-  border: 1px solid var(--border-accent);
-  border-radius: 999px;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  color: var(--gold);
-  white-space: nowrap;
-}
-
-@keyframes moonPulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.03); }
-}
-
-@keyframes slowSpin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-@keyframes slowSpinReverse {
-  from { transform: rotate(360deg); }
-  to { transform: rotate(0deg); }
-}
-
 /* ==========================================================================
-   内页页头 Banner
+   内页哥特氛围页头 Banner
    ========================================================================== */
 .page-banner {
-  padding: 60px 0 46px;
+  position: relative;
+  padding: 72px 0 56px;
   border-bottom: 1px solid var(--border-subtle);
-  background: linear-gradient(180deg, rgba(214, 48, 76, 0.08) 0%, transparent 100%);
+  background-image:
+    linear-gradient(90deg, rgba(8, 9, 16, 0.93) 0%, rgba(11, 13, 24, 0.78) 65%, rgba(11, 13, 24, 0.6) 100%),
+    linear-gradient(180deg, rgba(9, 10, 16, 0.25) 0%, rgba(9, 10, 16, 0.95) 100%),
+    url("assets/banner-gothic.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.page-banner-crimson {
+  background-image:
+    linear-gradient(90deg, rgba(8, 9, 16, 0.94) 0%, rgba(16, 10, 20, 0.78) 60%, rgba(11, 13, 24, 0.55) 100%),
+    linear-gradient(180deg, rgba(9, 10, 16, 0.2) 0%, rgba(9, 10, 16, 0.96) 100%),
+    url("assets/hero-bloodmoon.jpg");
 }
 
 .page-banner .breadcrumb {
   font-size: 0.84rem;
-  color: var(--text-muted);
+  color: var(--gold);
   margin-bottom: 12px;
+  letter-spacing: 0.05em;
 }
 
 .page-banner .breadcrumb a:hover {
@@ -402,14 +380,15 @@ svg {
 
 .page-banner h1 {
   font-family: var(--font-serif);
-  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
-  margin-bottom: 12px;
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  margin-bottom: 14px;
   letter-spacing: 0.04em;
 }
 
 .page-banner p {
-  color: var(--text-secondary);
-  max-width: 720px;
+  color: #cbd3e5;
+  max-width: 760px;
+  font-size: 1.02rem;
 }
 
 /* ==========================================================================
@@ -440,18 +419,18 @@ svg {
 
 .section-title {
   font-family: var(--font-serif);
-  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-size: clamp(1.55rem, 2.7vw, 2.2rem);
   font-weight: 700;
 }
 
 .section-desc {
   color: var(--text-secondary);
-  max-width: 640px;
+  max-width: 680px;
   margin-top: 8px;
 }
 
 /* ==========================================================================
-   卡片网格
+   通用卡片网格与首页角色画廊
    ========================================================================== */
 .card-grid {
   display: grid;
@@ -462,7 +441,7 @@ svg {
 .card-grid-2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
+  gap: 28px;
 }
 
 .card-grid-4 {
@@ -497,7 +476,7 @@ svg {
   transform: translateY(-4px);
   background: var(--bg-card-hover);
   border-color: var(--border-accent);
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.36);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42);
 }
 
 .card:hover::before {
@@ -511,8 +490,8 @@ svg {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(214, 48, 76, 0.14);
-  border: 1px solid rgba(214, 48, 76, 0.3);
+  background: rgba(214, 48, 76, 0.16);
+  border: 1px solid rgba(214, 48, 76, 0.35);
   color: var(--crimson-bright);
   font-size: 1.25rem;
   margin-bottom: 18px;
@@ -520,7 +499,7 @@ svg {
 
 .card h3 {
   font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-size: 1.26rem;
   margin-bottom: 10px;
 }
 
@@ -543,16 +522,72 @@ svg {
   color: #fff;
 }
 
+/* 首页角色立绘速览画廊 */
+.home-roster-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.roster-tile {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  aspect-ratio: 3 / 4;
+  display: block;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.roster-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.5s ease;
+}
+
+.roster-tile:hover {
+  transform: translateY(-6px);
+  border-color: var(--crimson-bright);
+  box-shadow: 0 16px 36px rgba(214, 48, 76, 0.28);
+}
+
+.roster-tile:hover img {
+  transform: scale(1.06);
+}
+
+.roster-tile-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 26px 14px 14px;
+  background: linear-gradient(180deg, transparent 0%, rgba(7, 8, 14, 0.94) 100%);
+}
+
+.roster-tile-caption strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  color: #fff;
+}
+
+.roster-tile-caption span {
+  font-size: 0.74rem;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+}
+
 /* 统计数据条 */
 .stats-bar {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
-  margin-top: 44px;
+  margin-top: 48px;
 }
 
 .stat-item {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(12, 14, 24, 0.74);
+  backdrop-filter: blur(8px);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 20px;
@@ -575,7 +610,7 @@ svg {
 
 /* 引用框 */
 .quote-banner {
-  background: linear-gradient(135deg, rgba(214, 48, 76, 0.12), rgba(79, 134, 255, 0.08));
+  background: linear-gradient(135deg, rgba(214, 48, 76, 0.14), rgba(79, 134, 255, 0.1));
   border: 1px solid var(--border-accent);
   border-left: 4px solid var(--crimson);
   border-radius: var(--radius-md);
@@ -584,7 +619,7 @@ svg {
 
 .quote-banner blockquote {
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: 1.22rem;
   color: var(--text-primary);
   margin-bottom: 10px;
 }
@@ -604,8 +639,8 @@ svg {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 32px;
-  padding: 18px 20px;
+  margin-bottom: 36px;
+  padding: 18px 22px;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
@@ -618,10 +653,10 @@ svg {
 }
 
 .filter-btn {
-  padding: 7px 15px;
+  padding: 8px 16px;
   border-radius: 999px;
   border: 1px solid var(--border-subtle);
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(255, 255, 255, 0.04);
   color: var(--text-secondary);
   font-size: 0.86rem;
   cursor: pointer;
@@ -630,22 +665,22 @@ svg {
 
 .filter-btn:hover {
   color: var(--text-primary);
-  border-color: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.24);
 }
 
 .filter-btn.active {
   background: var(--crimson);
   border-color: var(--crimson);
   color: #fff;
-  box-shadow: 0 4px 14px rgba(214, 48, 76, 0.35);
+  box-shadow: 0 4px 16px rgba(214, 48, 76, 0.38);
 }
 
 .search-input {
-  min-width: 240px;
+  min-width: 260px;
   padding: 9px 14px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-subtle);
-  background: rgba(9, 10, 16, 0.8);
+  background: rgba(9, 10, 16, 0.85);
   color: var(--text-primary);
   font-size: 0.9rem;
   outline: none;
@@ -666,61 +701,255 @@ svg {
 }
 
 .badge-crimson {
-  background: rgba(214, 48, 76, 0.18);
-  color: #ff7c92;
-  border: 1px solid rgba(214, 48, 76, 0.35);
+  background: rgba(214, 48, 76, 0.2);
+  color: #ff8297;
+  border: 1px solid rgba(214, 48, 76, 0.38);
 }
 
 .badge-blue {
-  background: rgba(79, 134, 255, 0.16);
-  color: #8cb4ff;
-  border: 1px solid rgba(79, 134, 255, 0.35);
+  background: rgba(79, 134, 255, 0.18);
+  color: #93baff;
+  border: 1px solid rgba(79, 134, 255, 0.38);
 }
 
 .badge-gold {
-  background: rgba(214, 178, 110, 0.16);
-  color: #ebd096;
-  border: 1px solid rgba(214, 178, 110, 0.35);
+  background: rgba(214, 178, 110, 0.18);
+  color: #f0d79e;
+  border: 1px solid rgba(214, 178, 110, 0.38);
 }
 
 /* ==========================================================================
-   角色卡片样式
+   角色介绍页 - 焦点角色大展厅（Spotlight Showcase）
    ========================================================================== */
-.char-card {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+.spotlight-box {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 36px;
+  background: linear-gradient(135deg, rgba(20, 22, 38, 0.92), rgba(12, 13, 24, 0.95));
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  margin-bottom: 24px;
 }
 
-.char-header {
+.spotlight-portrait {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  aspect-ratio: 3 / 4;
+  background: #0a0b12;
+}
+
+.spotlight-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.spotlight-portrait-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(9, 10, 16, 0.84);
+  border: 1px solid var(--border-accent);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+}
+
+.spotlight-info {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  justify-content: center;
   gap: 16px;
 }
 
-.char-avatar {
-  width: 56px;
-  height: 56px;
-  border-radius: 12px;
+.spotlight-info h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 3vw, 2.45rem);
+  line-height: 1.2;
+}
+
+.spotlight-en {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--crimson-bright);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.spotlight-quote {
+  padding: 14px 18px;
+  background: rgba(214, 48, 76, 0.1);
+  border-left: 3px solid var(--crimson);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-family: var(--font-serif);
+  font-size: 1.04rem;
+  color: #f6e7eb;
+}
+
+.spotlight-desc {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+}
+
+.stat-bars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 24px;
+  margin-top: 6px;
+}
+
+.stat-bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.stat-bar-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.stat-bar-head strong {
+  color: var(--gold);
+  font-family: var(--font-mono);
+}
+
+.stat-bar-track {
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.stat-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--crimson), var(--moon-blue));
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.spotlight-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.spotlight-thumb {
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-family: var(--font-serif);
-  font-size: 1.45rem;
-  font-weight: 700;
+  gap: 10px;
+  padding: 8px 14px 8px 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.spotlight-thumb img {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.spotlight-thumb span {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.spotlight-thumb:hover,
+.spotlight-thumb.active {
+  border-color: var(--crimson);
+  background: rgba(214, 48, 76, 0.18);
   color: #fff;
-  flex-shrink: 0;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   角色介绍页 - 大篇幅全员立绘档案卡（双列宽屏展示）
+   ========================================================================== */
+.char-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.char-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+  align-items: stretch;
+}
+
+.char-portrait-wrap {
+  position: relative;
+  min-height: 340px;
+  background: #0a0b12;
+  overflow: hidden;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.char-portrait-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.55s ease;
+}
+
+.char-card:hover .char-portrait-wrap img {
+  transform: scale(1.06);
+}
+
+.char-portrait-badge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: rgba(8, 9, 16, 0.84);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--gold);
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+
+.char-body {
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .char-name-group h3 {
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
   margin-bottom: 2px;
-  font-size: 1.18rem;
 }
 
 .char-en {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.76rem;
   color: var(--text-muted);
 }
 
@@ -730,13 +959,27 @@ svg {
   gap: 6px;
 }
 
+.char-quote-mini {
+  font-family: var(--font-serif);
+  font-size: 0.88rem;
+  color: #e4cad0;
+  border-left: 2px solid var(--crimson);
+  padding-left: 10px;
+}
+
+.char-summary {
+  color: var(--text-secondary);
+  font-size: 0.91rem;
+  line-height: 1.65;
+}
+
 .char-meta {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 8px;
   padding-top: 12px;
   border-top: 1px solid var(--border-subtle);
-  font-size: 0.84rem;
+  font-size: 0.83rem;
 }
 
 .char-meta span {
@@ -751,19 +994,21 @@ svg {
 .char-detail-btn {
   margin-top: auto;
   width: 100%;
-  padding: 9px 14px;
+  padding: 10px 14px;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--border-subtle);
-  background: rgba(255, 255, 255, 0.04);
-  color: var(--text-primary);
+  border: 1px solid rgba(214, 48, 76, 0.35);
+  background: rgba(214, 48, 76, 0.12);
+  color: #fff;
   font-size: 0.88rem;
+  font-weight: 600;
   cursor: pointer;
   transition: all var(--transition);
 }
 
 .char-detail-btn:hover {
-  background: rgba(214, 48, 76, 0.18);
+  background: var(--crimson);
   border-color: var(--crimson);
+  box-shadow: 0 6px 18px rgba(214, 48, 76, 0.36);
 }
 
 /* ==========================================================================
@@ -900,10 +1145,9 @@ svg {
 
 .accordion-content {
   display: none;
-  padding: 0 22px 20px;
+  padding: 16px 22px 20px;
   color: var(--text-secondary);
   border-top: 1px solid var(--border-subtle);
-  padding-top: 16px;
 }
 
 .accordion-item.open .accordion-content {
@@ -927,7 +1171,7 @@ svg {
 }
 
 .release-year-box {
-  background: linear-gradient(160deg, rgba(214, 48, 76, 0.2), rgba(15, 17, 30, 0.9));
+  background: linear-gradient(160deg, rgba(214, 48, 76, 0.22), rgba(15, 17, 30, 0.92));
   border: 1px solid var(--border-accent);
   border-radius: var(--radius-md);
   padding: 18px 14px;
@@ -989,7 +1233,7 @@ svg {
 }
 
 .data-table th {
-  background: rgba(214, 48, 76, 0.12);
+  background: rgba(214, 48, 76, 0.14);
   color: var(--text-primary);
   font-weight: 600;
   white-space: nowrap;
@@ -1004,14 +1248,14 @@ svg {
 }
 
 /* ==========================================================================
-   角色详情弹窗 Modal
+   角色详情双栏立绘弹窗 Modal
    ========================================================================== */
 .modal-backdrop {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background: rgba(4, 5, 10, 0.82);
-  backdrop-filter: blur(8px);
+  background: rgba(4, 5, 10, 0.86);
+  backdrop-filter: blur(10px);
   display: none;
   align-items: center;
   justify-content: center;
@@ -1025,28 +1269,50 @@ svg {
 
 .modal-box {
   width: 100%;
-  max-width: 620px;
-  max-height: 88vh;
+  max-width: 880px;
+  max-height: 90vh;
   overflow-y: auto;
   background: #121422;
   border: 1px solid var(--border-accent);
   border-radius: var(--radius-lg);
-  padding: 30px;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72);
   position: relative;
+}
+
+.modal-layout {
+  display: grid;
+  grid-template-columns: 310px 1fr;
+}
+
+.modal-art {
+  background: #090a10;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.modal-art img {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.modal-content-pane {
+  padding: 30px;
 }
 
 .modal-close {
   position: absolute;
-  top: 18px;
-  right: 18px;
-  width: 34px;
-  height: 34px;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
-  border: 1px solid var(--border-subtle);
-  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(9, 10, 16, 0.8);
   color: var(--text-primary);
-  font-size: 1.2rem;
+  font-size: 1.25rem;
   cursor: pointer;
 }
 
@@ -1056,30 +1322,30 @@ svg {
 }
 
 .modal-section {
-  margin-top: 18px;
-  padding-top: 16px;
+  margin-top: 16px;
+  padding-top: 14px;
   border-top: 1px solid var(--border-subtle);
 }
 
 .modal-section h4 {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   color: var(--gold);
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .modal-section p {
   color: var(--text-secondary);
-  font-size: 0.94rem;
+  font-size: 0.92rem;
 }
 
 /* ==========================================================================
-   页脚
+   页脚与空状态
    ========================================================================== */
 .site-footer {
   margin-top: 64px;
   padding: 38px 0;
   border-top: 1px solid var(--border-subtle);
-  background: rgba(6, 7, 12, 0.9);
+  background: rgba(6, 7, 12, 0.92);
   color: var(--text-muted);
   font-size: 0.86rem;
 }
@@ -1102,7 +1368,6 @@ svg {
   color: var(--text-primary);
 }
 
-/* 空状态提示 */
 .empty-state {
   text-align: center;
   padding: 48px 20px;
@@ -1119,19 +1384,26 @@ svg {
 /* ==========================================================================
    响应式适配
    ========================================================================== */
-@media (max-width: 960px) {
-  .hero-grid {
+@media (max-width: 1080px) {
+  .char-showcase-grid {
     grid-template-columns: 1fr;
-    text-align: center;
   }
 
-  .hero-lead {
-    margin-left: auto;
-    margin-right: auto;
+  .home-roster-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .hero-grid,
+  .spotlight-box {
+    grid-template-columns: 1fr;
   }
 
-  .hero-actions {
-    justify-content: center;
+  .spotlight-portrait {
+    max-width: 340px;
+    margin: 0 auto;
+    width: 100%;
   }
 
   .card-grid,
@@ -1168,8 +1440,24 @@ svg {
 
   .card-grid,
   .card-grid-2,
-  .card-grid-4 {
+  .card-grid-4,
+  .home-roster-strip,
+  .char-card,
+  .modal-layout,
+  .stat-bars {
     grid-template-columns: 1fr;
+  }
+
+  .char-portrait-wrap {
+    min-height: 300px;
+    max-height: 380px;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .modal-art img {
+    min-height: 260px;
+    max-height: 360px;
   }
 
   .release-card {

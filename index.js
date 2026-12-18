@@ -1,10 +1,12 @@
 /**
  * 《Melty Blood》系列中文专题站 - 通用交互脚本
- * 负责移动端导航菜单、角色筛选/搜索与详情弹窗、剧情时间线切换、折叠面板以及发售列表筛选。
+ * 负责移动端导航菜单、焦点角色展厅切换、角色筛选/搜索与双栏立绘详情弹窗、
+ * 剧情时间线切换、折叠面板以及发售列表筛选。
  */
 
 document.addEventListener("DOMContentLoaded", () => {
   initMobileNav();
+  initCharacterSpotlight();
   initCharacterFilters();
   initCharacterModal();
   initStoryTabs();
@@ -27,6 +29,57 @@ function initMobileNav() {
 }
 
 /**
+ * 初始化角色页顶部的焦点角色大展厅切换交互
+ */
+function initCharacterSpotlight() {
+  const thumbs = document.querySelectorAll(".spotlight-thumb");
+  const imgEl = document.getElementById("spotlight-img");
+  if (!thumbs.length || !imgEl) return;
+
+  const tagEl = document.getElementById("spotlight-tag");
+  const nameEl = document.getElementById("spotlight-name");
+  const enEl = document.getElementById("spotlight-en");
+  const quoteEl = document.getElementById("spotlight-quote");
+  const descEl = document.getElementById("spotlight-desc");
+
+  const statOffense = document.getElementById("stat-offense");
+  const statMobility = document.getElementById("stat-mobility");
+  const statZoning = document.getElementById("stat-zoning");
+  const statBurst = document.getElementById("stat-burst");
+
+  const valOffense = document.getElementById("val-offense");
+  const valMobility = document.getElementById("val-mobility");
+  const valZoning = document.getElementById("val-zoning");
+  const valBurst = document.getElementById("val-burst");
+
+  function setBar(fillEl, textEl, score) {
+    const num = Math.max(0, Math.min(100, Number(score) || 0));
+    if (fillEl) fillEl.style.width = `${num}%`;
+    if (textEl) textEl.textContent = `${num} / 100`;
+  }
+
+  thumbs.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      thumbs.forEach((t) => t.classList.remove("active"));
+      btn.classList.add("active");
+
+      imgEl.src = btn.dataset.img || "";
+      imgEl.alt = `${btn.dataset.name || ""} 立绘`;
+      if (tagEl) tagEl.textContent = btn.dataset.tag || "";
+      if (nameEl) nameEl.textContent = btn.dataset.name || "";
+      if (enEl) enEl.textContent = btn.dataset.en || "";
+      if (quoteEl) quoteEl.textContent = btn.dataset.quote || "";
+      if (descEl) descEl.textContent = btn.dataset.desc || "";
+
+      setBar(statOffense, valOffense, btn.dataset.offense);
+      setBar(statMobility, valMobility, btn.dataset.mobility);
+      setBar(statZoning, valZoning, btn.dataset.zoning);
+      setBar(statBurst, valBurst, btn.dataset.burst);
+    });
+  });
+}
+
+/**
  * 初始化角色介绍页的阵营筛选与关键词搜索
  */
 function initCharacterFilters() {
@@ -36,6 +89,7 @@ function initCharacterFilters() {
   const filterButtons = document.querySelectorAll("[data-char-filter]");
   const searchInput = document.getElementById("character-search");
   const emptyState = document.getElementById("character-empty");
+  const countBadge = document.getElementById("character-count");
   const cards = Array.from(grid.querySelectorAll(".char-card"));
 
   let activeGroup = "all";
@@ -54,6 +108,10 @@ function initCharacterFilters() {
       card.style.display = shouldShow ? "" : "none";
       if (shouldShow) visibleCount += 1;
     });
+
+    if (countBadge) {
+      countBadge.textContent = `当前显示 ${visibleCount} / ${cards.length} 位角色`;
+    }
 
     if (emptyState) {
       emptyState.style.display = visibleCount === 0 ? "block" : "none";
@@ -75,13 +133,14 @@ function initCharacterFilters() {
 }
 
 /**
- * 初始化角色详情弹窗
+ * 初始化双栏立绘角色详情弹窗
  */
 function initCharacterModal() {
   const modal = document.getElementById("character-modal");
   if (!modal) return;
 
   const closeBtn = modal.querySelector(".modal-close");
+  const imgEl = document.getElementById("modal-char-img");
   const titleEl = document.getElementById("modal-char-name");
   const subEl = document.getElementById("modal-char-sub");
   const roleEl = document.getElementById("modal-char-role");
@@ -90,6 +149,10 @@ function initCharacterModal() {
   const arcDriveEl = document.getElementById("modal-char-arcdrive");
 
   function openModal(card) {
+    if (imgEl) {
+      imgEl.src = card.dataset.img || "";
+      imgEl.alt = `${card.dataset.name || ""} 立绘`;
+    }
     if (titleEl) titleEl.textContent = card.dataset.name || "";
     if (subEl) subEl.textContent = card.dataset.en || "";
     if (roleEl) roleEl.textContent = card.dataset.role || "";
