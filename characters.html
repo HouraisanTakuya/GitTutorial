@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>角色介绍 - MELTY BLOOD 月姬格斗中文专题站</title>
+  <meta name="description" content="《Melty Blood》系列主要参战角色详细介绍，涵盖远野家、真祖与死徒、圣堂教会、阿特拉斯院与经典原创角色。" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-title">MELTY BLOOD</span>
+          <span class="brand-sub">月姬格斗中文档案</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页概览</a>
+        <a href="characters.html" class="active">角色介绍</a>
+        <a href="story.html">剧情详解</a>
+        <a href="releases.html">系列发售</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">首页</a> / 角色介绍</div>
+        <h1>参战角色档案</h1>
+        <p>从拥有“直死之魔眼”的少年远野志贵，到君临夜之世界的真祖公主与阿特拉斯院炼金术师。点击任意角色卡片的“查看详细档案”，可阅览背景故事、战斗定位与必杀技情报。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- 筛选与搜索栏 -->
+        <div class="toolbar">
+          <div class="filter-group" role="group" aria-label="按阵营筛选角色">
+            <button class="filter-btn active" type="button" data-char-filter="all">全部角色</button>
+            <button class="filter-btn" type="button" data-char-filter="tohno">远野家与人类</button>
+            <button class="filter-btn" type="button" data-char-filter="vampire">真祖与死徒</button>
+            <button class="filter-btn" type="button" data-char-filter="church">教会与魔术协会</button>
+            <button class="filter-btn" type="button" data-char-filter="special">人气与衍生角色</button>
+          </div>
+          <input
+            id="character-search"
+            class="search-input"
+            type="search"
+            placeholder="搜索角色名、称号或阵营..."
+            aria-label="搜索角色"
+          />
+        </div>
+
+        <!-- 角色网格 -->
+        <div id="character-grid" class="card-grid">
+          <!-- 远野志贵 -->
+          <article
+            class="card char-card"
+            data-group="tohno"
+            data-search="远野志贵 shiki tohno 直死魔眼 七夜 主角 远野家"
+            data-name="远野志贵"
+            data-en="Shiki Tohno"
+            data-role="近战突进 / 均衡型主角"
+            data-lore="《月姬》与《Melty Blood》系列的男主角。因幼年濒死经历获得了能够看见万物“死之线”与“死之点”的直死之魔眼，平日依靠苍崎青子赠予的“魔眼杀”眼镜维持正常生活。在原版《Melty Blood》中，他协助紫苑追查蔓延于三咲市的“瓦拉契亚之夜”异变。"
+            data-style="以七夜暗杀术的体术与短刀“七津夜”为核心，攻击动作干脆利落，兼备突进压制、无敌升龙与择点能力，是系列中最具代表性的入门兼上限极高的标准近战角色。"
+            data-arcdrive="直死之魔眼 / 极死·七夜 —— 摘下眼镜看穿对手死线，以肉眼难以捕捉的速度施展致命十七分割。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #2748a8, #121d47);">志</div>
+              <div class="char-name-group">
+                <h3>远野志贵</h3>
+                <div class="char-en">Shiki Tohno</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-blue">远野家</span>
+              <span class="badge badge-crimson">直死之魔眼</span>
+            </div>
+            <p>手握短刀与直死魔眼的普通高中生。在红月笼罩的夜色中，以七夜流暗杀体术斩断非人之物的宿命。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>高速近战</strong></div>
+              <div><span>登场作品：</span><strong>全系列</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 爱尔奎特 -->
+          <article
+            class="card char-card"
+            data-group="vampire"
+            data-search="爱尔奎特 布伦史塔德 arcueid brunestud 真祖 公主 吸血鬼"
+            data-name="爱尔奎特·布伦史塔德"
+            data-en="Arcueid Brunestud"
+            data-role="强攻压制 / 霸体突进"
+            data-lore="吸血鬼中最古老的“真祖”皇族，被称为“白色吸血鬼”与“月之公主”。她兼具天真率直的少女性格与压倒性的战斗本能，与远野志贵之间有着剪不断理还乱的羁绊，也是系列最具象征意义的女主角。"
+            data-style="拥有极佳的移动速度、高伤害连段与带霸体判定的突进技，擅长贴身连续压制与爆发输出。虽然远程牵制手段有限，但一旦近身就能凭借绝对力量主导战局。"
+            data-arcdrive="空想具现化 / 苍白之月 —— 具现真祖本源之力，以撕裂大地的爪击与月光洪流吞噬对手。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #d6304c, #6e1023);">爱</div>
+              <div class="char-name-group">
+                <h3>爱尔奎特·布伦史塔德</h3>
+                <div class="char-en">Arcueid Brunestud</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-crimson">真祖</span>
+              <span class="badge badge-gold">月之公主</span>
+            </div>
+            <p>立于吸血种顶点的白衣真祖。性格开朗却蕴藏毁天灭地之力，在月下以纯粹的野性与速度横扫强敌。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>强攻压制</strong></div>
+              <div><span>登场作品：</span><strong>全系列</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 紫苑 -->
+          <article
+            class="card char-card"
+            data-group="church"
+            data-search="紫苑 艾尔特纳姆 阿特拉斯亚 sion eltnam atlasia 炼金术师 原版主角"
+            data-name="紫苑·艾尔特纳姆·阿特拉斯亚"
+            data-en="Sion Eltnam Atlasia"
+            data-role="中距离全能 / 鞭枪连携"
+            data-lore="原版《Melty Blood》至《Actress Again》的真正核心女主角。隶属魔术协会三大部门之一“阿特拉斯院”的炼金术师，为了寻找治愈吸血冲动的方法并讨伐“瓦拉契亚之夜”而来到三咲市，与志贵结成搭档。"
+            data-style="使用名为“以太细丝（Etherlite）”的炼金鞭与手枪作战，中距离牵制范围优秀，连段节奏紧凑且具备丰富的择点与压起身手段。此外在系列中还衍生出吸血冲动爆发形态“吸血鬼紫苑”。"
+            data-arcdrive="Barrel Replica / 黑枪 —— 构筑阿特拉斯院七大兵器之一的仿制品，以概念武装贯穿不死之躯。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #6c46b8, #281652);">紫</div>
+              <div class="char-name-group">
+                <h3>紫苑·艾尔特纳姆·阿特拉斯亚</h3>
+                <div class="char-en">Sion Eltnam Atlasia</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-blue">阿特拉斯院</span>
+              <span class="badge badge-gold">原版主角</span>
+            </div>
+            <p>来自阿特拉斯院的冷静炼金术师，以精密演算驱动以太细丝与手枪，是贯穿旧版《Melty Blood》主线的灵魂人物。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>中距离全能</strong></div>
+              <div><span>登场作品：</span><strong>无印 ~ AACC</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 希耶尔 -->
+          <article
+            class="card char-card"
+            data-group="church"
+            data-search="希耶尔 ciel 圣堂教会 埋葬机关 黑键 第七圣典 咖喱学姐"
+            data-name="希耶尔"
+            data-en="Ciel"
+            data-role="远程牵制 / 机动压制"
+            data-lore="表面上是远野志贵学校的温柔学姐、热爱咖喱的茶道部成员，真实身份则是圣堂教会“埋葬机关”第七位代行者。拥有极强的魔术回路与不死体质，背负着清除死徒与罗亚转世的使命。"
+            data-style="以“黑键”投掷进行多角度牵制与空对空压制，配合高机动冲刺与“第七圣典”武装打击，能灵活在远程风筝与近身突袭之间切换，在《Type Lumina》中更衍生出“武装希耶尔”。"
+            data-arcdrive="第七圣典·原罪断罪 —— 展开巨大概念武装，以圣堂教会最高规格的异端审问一击定胜负。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #2b6cb0, #163254);">希</div>
+              <div class="char-name-group">
+                <h3>希耶尔</h3>
+                <div class="char-en">Ciel</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-blue">埋葬机关</span>
+              <span class="badge badge-gold">黑键代行者</span>
+            </div>
+            <p>圣堂教会最强的代行者之一。手持漫天飞舞的黑键与概念武装第七圣典，在学姐与猎手身份间游刃有余。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>中远程牵制</strong></div>
+              <div><span>登场作品：</span><strong>全系列</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 远野秋叶 -->
+          <article
+            class="card char-card"
+            data-group="tohno"
+            data-search="远野秋叶 akiha tohno 槛发 红赤朱 妹妹 远野家当主"
+            data-name="远野秋叶"
+            data-en="Akiha Tohno"
+            data-role="陷阱压制 / 持续控场"
+            data-lore="远野志贵的妹妹，也是远野家现任年轻当主。举止优雅、严格自律，体内流淌着混血“红赤朱”的炽热血脉，能够释放名为“槛发”的掠夺热量之力，在战斗中展现凌厉的女王气场。"
+            data-style="擅长通过火环（赤主之槛）封锁对手起身与走位，压制力极强。历代还常以“红赤朱秋叶”等形态登场，兼具高速冲刺与强力中段择。"
+            data-arcdrive="赤主·槛发 —— 黑发化作赤红，以掠夺生机的炽炎之轮将战场化为绝境。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #b8293d, #3b0d17);">秋</div>
+              <div class="char-name-group">
+                <h3>远野秋叶</h3>
+                <div class="char-en">Akiha Tohno</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-blue">远野家</span>
+              <span class="badge badge-crimson">槛发</span>
+            </div>
+            <p>端庄威严的远野家当主。以“槛发”之焰构筑严密陷阱，在攻防转换间持续压迫对手的行动空间。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>陷阱控场</strong></div>
+              <div><span>登场作品：</span><strong>全系列</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 瓦拉契亚之夜 -->
+          <article
+            class="card char-card"
+            data-group="vampire"
+            data-search="瓦拉契亚之夜 wallachia tatari 茨比亚 死徒二十七祖 原版boss"
+            data-name="瓦拉契亚之夜"
+            data-en="Night of Wallachia (TATARI)"
+            data-role="幻影分身 / 狂气BOSS"
+            data-lore="原名茨比亚·艾尔特纳姆·欧贝隆，曾任阿特拉斯院院长，为回避人类灭亡的未来而与朱月立契化为死徒二十七祖第十三祖“TATARI”。他化为没有实体的现象，在满月之夜具现人们的恐惧与传闻。"
+            data-style="极具特色的戏法与召唤型角色，能够召唤红月幻影、分身与死徒群进行多维度立体进攻，台词狂气十足，是旧版《Melty Blood》最具压迫感的最终 Boss。"
+            data-arcdrive="瓦拉契亚之夜（TATARI） —— 令红月降临、具现都市传说的无尽梦魇。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #7c1c4e, #24081c);">瓦</div>
+              <div class="char-name-group">
+                <h3>瓦拉契亚之夜</h3>
+                <div class="char-en">Night of Wallachia</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-crimson">死徒二十七祖</span>
+              <span class="badge badge-gold">原版 Boss</span>
+            </div>
+            <p>将自身化作“祟”之现象的异端死徒。以狂气的演绎具现人心恐惧，掀起了旧版《Melty Blood》的全部风暴。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>召唤戏法</strong></div>
+              <div><span>登场作品：</span><strong>无印 ~ AACC</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 琥珀与翡翠 -->
+          <article
+            class="card char-card"
+            data-group="tohno"
+            data-search="琥珀 翡翠 hisui kohaku 双子女仆 远野家 植物 便当"
+            data-name="翡翠 &amp; 琥珀"
+            data-en="Hisui &amp; Kohaku"
+            data-role="双人切换 / 道具与陷阱"
+            data-lore="侍奉远野家的双胞胎女仆。妹妹翡翠沉默寡言、负责宅邸内务与照料志贵；姐姐琥珀总是面带微笑、精于药学与扫帚藏刀。除了各自独立参战，两人还可组成“翡翠＆琥珀”双人搭档形态。"
+            data-style="单人时翡翠擅长“便当”与物件封锁，琥珀则擅长设置植物陷阱与扫帚连击；双人组合则允许实时切换与援护连携，战术变化极为丰富，是高手极为喜爱的技巧型角色。"
+            data-arcdrive="双子合击·暗黑翡翠拳 / 拔刀扫帚斩 —— 充满反差萌与极高伤害的招牌终结技。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #2d8a68, #143d30);">双</div>
+              <div class="char-name-group">
+                <h3>翡翠 &amp; 琥珀</h3>
+                <div class="char-en">Hisui &amp; Kohaku</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-blue">远野家女仆</span>
+              <span class="badge badge-gold">双人连携</span>
+            </div>
+            <p>远野宅邸的双胞胎女仆。一人冷静沉着，一人笑靥如花，战场上的道具陷阱与双人切换令人防不胜防。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>陷阱 / 切换</strong></div>
+              <div><span>登场作品：</span><strong>全系列</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 暴走爱尔奎特 -->
+          <article
+            class="card char-card"
+            data-group="vampire special"
+            data-search="暴走爱尔奎特 red arcueid 真祖 吸血冲动 狂暴"
+            data-name="暴走爱尔奎特"
+            data-en="Red Arcueid"
+            data-role="超高速进攻 / 远程光环"
+            data-lore="爱尔奎特因吸血冲动失控或被“瓦拉契亚之夜”传闻具现出的凶暴姿态。平日被封印的真祖威能全面解放，攻击性大幅提升，眼神冷冽且充满傲慢的支配欲。"
+            data-style="与通常形态不同，暴走爱尔奎特拥有极具威胁的远程弹幕、瞬移奇袭与超高速压制，但防御力偏低，属于典型的“玻璃大炮”高风险高回报角色。"
+            data-arcdrive="千年城·血之冲击 —— 召唤鲜红月光与狂暴魔力撕碎一切阻碍。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #ff2e55, #4a0415);">暴</div>
+              <div class="char-name-group">
+                <h3>暴走爱尔奎特</h3>
+                <div class="char-en">Red Arcueid</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-crimson">真祖失控</span>
+              <span class="badge badge-gold">高爆发</span>
+            </div>
+            <p>解放吸血冲动后的真祖姿态。以瞬移、弹幕与狂风暴雨般的压制令对手几乎无法喘息。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>高速奇袭</strong></div>
+              <div><span>登场作品：</span><strong>全系列</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 弗洛夫 -->
+          <article
+            class="card char-card"
+            data-group="vampire"
+            data-search="弗洛夫 阿尔汉格尔 vlov arkhangel 死徒 重制版 冰火"
+            data-name="弗洛夫·阿尔汉格尔"
+            data-en="Vlov Arkhangel"
+            data-role="远程弹幕 / 冰火双形态"
+            data-lore="《月姬 -A piece of blue glass moon-》与《Melty Blood: Type Lumina》中新登场的强力死徒。原为死徒二十七祖之一的随从，继承“原理血戒”后成为操控烈焰与极寒的危险猎手。"
+            data-style="以超长距离的炎枪与冰柱牵制为核心，具备在对手近身前将其封锁在版边的统治力。在受创或血量降低后会切换至“冰”形态，弹幕覆盖范围与压迫感进一步升级。"
+            data-arcdrive="原理血戒·极寒葬送 —— 以足以冻结整座城市的绝对零度终结战斗。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #3c78d8, #8c2332);">弗</div>
+              <div class="char-name-group">
+                <h3>弗洛夫·阿尔汉格尔</h3>
+                <div class="char-en">Vlov Arkhangel</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-crimson">死徒</span>
+              <span class="badge badge-blue">Type Lumina 新锐</span>
+            </div>
+            <p>身负“原理血戒”的苍白骑士。在烈焰与极寒双态间切换，是《Type Lumina》中最具压迫感的远程霸主。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>远程弹幕</strong></div>
+              <div><span>登场作品：</span><strong>Type Lumina</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+
+          <!-- 猫姬 -->
+          <article
+            class="card char-card"
+            data-group="special"
+            data-search="猫姬 neco-arc 搞笑 吉祥物 魔性 彩蛋"
+            data-name="猫姬"
+            data-en="Neco-Arc"
+            data-role="随机戏法 / 吉祥物角色"
+            data-lore="起源于《月姬》知得留老师教室的 Q 版恶搞吉祥物，在《Melty Blood》中正式作为可操作角色参战，并凭借极具魔性的语音与无厘头招式风靡全球格斗游戏与二次元社区。"
+            data-style="体型极小导致许多常规连段容易挥空，招式包含眼部激光、召唤杂鱼猫群与随机道具，充满不可预测的娱乐性与心理干扰效果。"
+            data-arcdrive="真祖大暴走·猫之军团 —— 召唤成群猫姬以无厘头的方式席卷整个屏幕。"
+          >
+            <div class="char-header">
+              <div class="char-avatar" style="background: linear-gradient(135deg, #d69c36, #6b4610);">猫</div>
+              <div class="char-name-group">
+                <h3>猫姬</h3>
+                <div class="char-en">Neco-Arc</div>
+              </div>
+            </div>
+            <div class="char-tags">
+              <span class="badge badge-gold">人气吉祥物</span>
+              <span class="badge badge-crimson">恶搞特化</span>
+            </div>
+            <p>跨越次元壁的 TYPE-MOON 传奇吉祥物。以超小受击判定、激光眼与召唤猫群让严肃的红月战场瞬间充满欢声笑语。</p>
+            <div class="char-meta">
+              <div><span>战斗类型：</span><strong>随机戏法</strong></div>
+              <div><span>登场作品：</span><strong>AC / AA / TL</strong></div>
+            </div>
+            <button class="char-detail-btn" type="button">查看详细档案</button>
+          </article>
+        </div>
+
+        <div id="character-empty" class="empty-state" style="display: none; margin-top: 24px;">
+          未找到符合条件的角色，请尝试切换阵营或修改搜索关键词。
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 角色详情弹窗 -->
+  <div id="character-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-char-name">
+    <div class="modal-box">
+      <button class="modal-close" type="button" aria-label="关闭弹窗">×</button>
+      <span class="section-tag">CHARACTER PROFILE</span>
+      <h2 id="modal-char-name" style="font-family: var(--font-serif); font-size: 1.7rem;"></h2>
+      <p id="modal-char-sub" style="font-family: var(--font-mono); color: var(--text-muted); font-size: 0.85rem;"></p>
+
+      <div class="modal-section">
+        <h4>战斗定位</h4>
+        <p id="modal-char-role"></p>
+      </div>
+      <div class="modal-section">
+        <h4>背景与人物档案</h4>
+        <p id="modal-char-lore"></p>
+      </div>
+      <div class="modal-section">
+        <h4>实战风格</h4>
+        <p id="modal-char-style"></p>
+      </div>
+      <div class="modal-section">
+        <h4>代表性超必杀（Arc Drive / Last Arc）</h4>
+        <p id="modal-char-arcdrive"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>《Melty Blood》系列中文专题介绍站 · 角色档案库</div>
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="characters.html">角色介绍</a>
+        <a href="story.html">剧情详解</a>
+        <a href="releases.html">系列发售</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
